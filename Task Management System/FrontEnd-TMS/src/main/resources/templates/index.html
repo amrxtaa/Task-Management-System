@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Management System</title>
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/5.1.3/css/bootstrap.min.css}">
+    <style>
+        body {
+            background-image: url('/task_cover.png'); /* Adjust the path to your image */
+            background-size: cover;
+            background-position: center;
+            height: 100vh; /* Ensures the background image covers the entire viewport */
+            margin: 0; /* Removes default margin */
+            padding: 0; /* Removes default padding */
+        }
+        .display-1 {
+            font-family: "Times New Roman", serif;
+            font-size: 56px; /* Change the font size */
+            font-weight: bold; /* Make the font bold */
+            color: blue; /* Change the font color */
+        }
+
+        .custom-box {
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+            border-radius: 10px; /* Rounded corners */
+            padding: 10px;
+            margin-bottom: 20px; /* Add space between boxes */
+        }
+
+        .custom-title {
+            font-family: "Times New Roman", serif;
+            font-weight: bold;
+            font-size: 36px;
+            color: blue;
+        }
+
+        .table-name {
+            font-size: 24px;
+            color: blue; /* Dark gray color */
+            margin-top: 10px; /* Add space between name and table name */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="display-1 text-center mb-5">Task Management System</h1>
+        <div class="row">
+            <div class="col-md-4">
+                <a href="/Tasks" style="text-decoration: none; color: inherit;">
+                    <div class="custom-box">
+                        <h2 class="custom-title">Hansika</h2>
+                        <p class="table-name">Task</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="page2" style="text-decoration: none; color: inherit;">
+               <!--  <a href="api/notifications/all" class="btn btn-primary mt-4" id="notificationLink">View Notification Table</a>  -->
+                    <div class="custom-box">
+                        <h2 class="custom-title">Tejasri</h2>
+                        <p class="table-name">Notification</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="/sanjana" style="text-decoration: none; color: inherit;">
+                    <div class="custom-box">
+                        <h2 class="custom-title">Sanjana</h2>
+                        <p class="table-name">Notification</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="/sujana" style="text-decoration: none; color: inherit;">
+                    <div class="custom-box">
+                        <h2 class="custom-title">Sujana</h2>
+                        <p class="table-name">Userrole</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="/disha" style="text-decoration: none; color: inherit;">
+                    <div class="custom-box">
+                        <h2 class="custom-title">Disha</h2>
+                        <p class="table-name">User</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <script th:src="@{/webjars/bootstrap/5.1.3/js/bootstrap.bundle.min.js}"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Task</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        /* Add custom styles here */
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="mb-4">Update Task</h1>
+        <form action="/update" method="post">
+            <!-- Hidden input field to store the taskid -->
+           
+             <div class="form-group">
+                <label for="taskId">Task ID:</label>
+                <input type="number" class="form-control" id="taskid" name="taskid" readonly th:value="${task.taskid}">
+            </div>
+            <!-- Task name -->
+            <div class="form-group">
+                <label for="taskname">Task Name:</label>
+                <input type="text" class="form-control" id="taskname" name="taskname" th:value="${task.taskname}">
+            </div>
+            
+            <!-- Description -->
+            <div class="form-group">
+                <label for="description">Description:</label>
+                <textarea class="form-control" id="description" name="description" rows="3" th:text="${task.description}"></textarea>
+            </div>
+            
+            <!-- Due Date -->
+            <div class="form-group">
+                <label for="due_date">Due Date:</label>
+                <input type="date" class="form-control" id="due_date" name="due_date" th:value="${task.due_date}">
+            </div>
+            
+            <!-- Priority -->
+            <div class="form-group">
+                <label for="priority">Priority:</label>
+                <input type="text" class="form-control" id="priority" name="priority" th:value="${task.priority}">
+            </div>
+            
+            <!-- Status -->
+            <div class="form-group">
+                <label for="status">Status:</label>
+                <input type="text" class="form-control" id="status" name="status" th:value="${task.status}">
+            </div>
+            
+            <!-- Add more fields as needed -->
+            
+            <!-- Submit button -->
+            <button type="submit" class="btn btn-primary">Update Task</button>
+        </form>
+    </div>
+</body>
+</html>

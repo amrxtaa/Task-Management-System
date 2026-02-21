@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Tasks</title>
+<!-- Bootstrap CSS -->
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+<!-- Custom CSS -->
+<style>
+        /* Add custom styles here */
+</style>
+</head>
+<body>
+<div class="container mt-4">
+<h1 class="mb-4">All Tasks</h1>
+<table class="table">
+<thead class="thead-dark">
+<tr>
+<th>Task ID</th>
+<th>Task Name</th>
+<th>Description</th>
+<th>Due Date</th>
+<th>Priority</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr th:each="task : ${tasks}">
+<td th:text="${task.taskid}"></td>
+<td th:text="${task.taskname}"></td>
+<td th:text="${task.description}"></td>
+<td th:text="${task.due_date}"></td>
+<td th:text="${task.priority}"></td>
+<td th:text="${task.status}"></td>
+<td>
+<a th:href="@{'/update/' + ${task.taskid}}" class="update-button">Update</a>
+</td>
+</tr>
+</tbody>
+</table>
+<div th:if="${#lists.isEmpty(tasks)}" class="alert alert-info">No tasks found</div>
+<a class="update-button" th:href="@{/insert}">Add New Task</a>
+
+</div>
+</body>
+</html>
+
